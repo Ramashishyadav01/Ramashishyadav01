@@ -5,7 +5,7 @@
 </h3>
 
 <p align="center">
-Building modern, scalable and user-friendly web applications with JavaScript,TypeScript, React, Node.js, Express.js and MongoDB.
+Building modern, scalable and user-friendly web applications with JavaScript, TypeScript, React, Node.js, Express.js, PostgreSQL and MongoDB.
 </p>
 
 ---
@@ -15,7 +15,7 @@ Building modern, scalable and user-friendly web applications with JavaScript,Typ
 - 🎓 Computer Science Engineering Graduate
 - 💻 Full Stack Developer | MERN Stack Developer
 - 🚀 Passionate about building scalable and real-world applications
-- 🌱 Currently improving my skills in TypeScript, Next.js, Docker & Cloud Technologies
+- 🌱 Currently improving my skills in  Next.js, Nest.js, Docker & Cloud Technologies
 - 🔥 Love solving problems and creating impactful web solutions
 
 
@@ -60,7 +60,7 @@ Building modern, scalable and user-friendly web applications with JavaScript,Typ
 
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
 
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4479A1?style=for-the-badge&logo=mysql"/>
 
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 
