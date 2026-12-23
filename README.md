@@ -75,6 +75,18 @@ Building modern, scalable and user-friendly web applications with JavaScript, Ty
 
 # 🚀 Featured Projects
 
+## 🌾 KrishiKhata - Full Stack Agriculture Management Platform
+
+A complete agriculture management application designed to help farmers manage farming activities, track agricultural equipment, and maintain digital farming records with secure authentication.
+
+### Tech Stack:
+
+`JavaScript` `React` `Tailwind CSS` `Node.js` `Express.js` `MongoDB` `JWT`
+
+🔗 Repository:
+
+https://github.com/Ramashishyadav01/KrishiKhata
+
 
 ## 🛒 E-Shop - Full Stack E-Commerce Platform
 
@@ -90,6 +102,22 @@ https://github.com/Ramashishyadav01/E-Shop
 
 
 ---
+
+## 🔭 AstroVision - Full Stack Astrology Reports Web Application
+
+A complete astrology web application that allows users to generate, view, and manage Vedic and Western astrology reports, including planetary positions, birth charts, and daily Panchang with secure authentication.
+
+### Tech Stack:
+
+`JavaScript` `React.js` `Tailwind CSS` `Node.js` `Express.js` `MongoDB` `JWT` `FreeAstrologyAPI`
+
+🔗 Repository:
+
+https://github.com/Ramashishyadav01/AstroVision
+
+🌐 Live Demo:
+
+https://astro-vision-zeta.vercel.app/
 
 
 ## 💬 Chatify - Real Time Chat Application
